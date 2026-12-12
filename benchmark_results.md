@@ -2,15 +2,15 @@
 
 | Day | Solution | Status | Mean (ms) | Median (ms) | Min (ms) | Max (ms) | LOC | NCLOC | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| day01 | solution.py | Success | 26.72 | 27.24 | 24.18 | 28.45 | 37 | 28 |  |
-| day02 | solution.py | Success | 24.55 | 24.88 | 23.88 | 25.00 | 58 | 44 |  |
-| day03 | solution.py | Success | 61.61 | 61.68 | 56.98 | 65.89 | 92 | 75 | Bitmask square counting |
-| day04 | solution.py | Success | 49.85 | 49.92 | 46.30 | 53.43 | 56 | 43 |  |
-| day05 | solution.py | Success | 35.05 | 35.65 | 30.15 | 37.16 | 76 | 63 |  |
-| day06 | solution.py | Success | 30.06 | 31.02 | 26.60 | 32.51 | 153 | 126 | Grid reconstruction |
-| day07 | solution.py | Success | 41.07 | 42.67 | 34.68 | 44.29 | 222 | 191 | Exact sparse elimination |
-| day08 | solution.py | Success | 27.03 | 27.32 | 26.13 | 27.59 | 66 | 50 | Backward index tracing |
-| day09 | solution.py | Success | 73.85 | 72.49 | 70.61 | 80.57 | 375 | 335 | Single-loop propagation |
-| day10 | solution.py | Success | 162.38 | 159.95 | 158.37 | 169.29 | 211 | 179 | Pairwise PDB A* & bucketed A* |
-| day11 | solution.py | Success | 150.28 | 149.71 | 137.77 | 169.35 | 119 | 101 | Interval inversion |
-| day12 | solution.py | Success | 183.79 | 181.91 | 177.24 | 192.05 | 160 | 133 | Hierarchical doorway DP |
+| day01 | solution.py | Success | 27.98 | 27.28 | 26.47 | 30.75 | 37 | 28 |  |
+| day02 | solution.py | Success | 23.00 | 24.30 | 19.69 | 25.72 | 58 | 44 |  |
+| day03 | solution.py | Success | 63.09 | 63.42 | 57.92 | 66.18 | 92 | 75 | Bitmask square counting |
+| day04 | solution.py | Success | 50.87 | 49.71 | 46.62 | 57.16 | 56 | 43 |  |
+| day05 | solution.py | Success | 36.50 | 37.12 | 32.06 | 38.71 | 76 | 63 |  |
+| day06 | solution.py | Success | 30.16 | 30.65 | 26.55 | 31.90 | 153 | 126 | Grid reconstruction |
+| day07 | solution.py | Success | 44.38 | 44.42 | 43.52 | 45.08 | 222 | 191 | Exact sparse elimination |
+| day08 | solution.py | Success | 25.97 | 27.27 | 23.27 | 28.04 | 66 | 50 | Backward index tracing |
+| day09 | solution.py | Success | 76.68 | 79.00 | 70.13 | 83.97 | 375 | 335 | Single-loop propagation |
+| day10 | solution.py | Success | 84.80 | 83.57 | 79.28 | 93.34 | 327 | 286 | Bit-parallel SCS & bucketed A* |
+| day11 | solution.py | Success | 56.19 | 56.14 | 55.48 | 57.08 | 222 | 194 | Lazy affine & zero-sort bisect |
+| day12 | solution.py | Success | 78.08 | 74.97 | 66.56 | 91.35 | 200 | 171 | Fused interface graph DP |
